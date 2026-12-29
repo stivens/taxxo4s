@@ -102,7 +102,7 @@ lazy val core = project
       "com.github.plokhotnyuk.jsoniter-scala" %% "jsoniter-scala-circe" % jsoniterVersion,
       "org.scalameta" %% "munit" % "1.3.7" % Test,
       "com.softwaremill.sttp.client4" %% "cats" % sttpVersion % Test,
-      "org.typelevel" %% "cats-effect" % "3.7.1" % Test,
+      "org.typelevel" %% "cats-effect" % "3.7.2" % Test,
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test,
       "com.softwaremill.sttp.client4" %% "zio" % sttpVersion % Test,
       "dev.zio" %% "zio-test" % "2.1.28" % Test,
